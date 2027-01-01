@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://wxecrinlrftcrzmtrqkv.supabase.co; form-action 'none'; base-uri 'none'">
+<title>OVERWATCH sign-in</title>
+<link rel="stylesheet" href="consent.css">
+</head>
+<body>
+<main>
+  <h1>OVERWATCH</h1>
+  <p id="message" role="status">Loading…</p>
+
+  <form id="signin" hidden>
+    <label for="email">Email</label>
+    <input id="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <button type="submit">Sign in</button>
+  </form>
+
+  <section id="approve" hidden>
+    <p><strong id="client"></strong> wants to connect to OVERWATCH. It will be able to read your schedule and log, and to change the plan.</p>
+    <p>You will be sent back to <strong id="destination"></strong>.</p>
+    <p>Approve only if you just started this yourself.</p>
+    <button id="yes" type="button">Approve</button>
+    <button id="no" type="button" class="secondary">Deny</button>
+  </section>
+</main>
+<script src="supabase.js"></script>
+<script src="consent.js"></script>
+</body>
+</html>
